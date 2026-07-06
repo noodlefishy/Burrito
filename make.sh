@@ -132,3 +132,9 @@ rm -rf "$OUTPUT_DIR"
 echo "Output: ./$OUTPUT_DIR"
 echo "=== Verification ==="
 "./$OUTPUT_DIR/bin/java" --list-modules | grep -E "kotlin|ktor|kotlinx|config" || true
+
+echo "=== Generating args file for compilation ==="
+CP_LIST=$(echo "$LIBS_DIR"/*.jar | tr ' ' ':')
+cat << EOF > args
+-cp $CP_LIST
+EOF
