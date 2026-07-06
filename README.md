@@ -58,4 +58,3 @@ Because the JRE contains a custom system-level logging library, running Gradle o
 5. **Run tests using:** Change from *Gradle* to **IntelliJ IDEA**.
 
 Sorry future me, this happens per project </3
-```
