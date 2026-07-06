@@ -1,0 +1,5 @@
+.DS_Store
+corretto-21.jdk/
+archives
+.gradle
+burrito-jre-embedded
